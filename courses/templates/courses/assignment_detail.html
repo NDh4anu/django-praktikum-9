@@ -1,0 +1,37 @@
+{% extends 'courses/base.html' %}
+
+{% block content %}
+<div class="card shadow-sm p-4 mb-4">
+    <h2>{{ assignment.title }}</h2>
+    <p>Course: <strong>{{ assignment.course.title }}</strong></p>
+    <p>Deadline: <span class="badge bg-danger">{{ assignment.deadline|date:"d M Y H:i" }}</span></p>
+</div>
+
+<h4>Submissions</h4>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Mahasiswa</th>
+            <th>File</th>
+            <th>Nilai</th>
+            <th>Waktu Submit</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for s in submissions %}
+        <tr>
+            <td>{{ s.student.user.username }}</td>
+            <td><a href="{{ s.file.url }}">{{ s.file.name }}</a></td>
+            <td>{{ s.grade|default:"Belum dinilai" }}</td>
+            <td>{{ s.submitted_at|date:"d M Y H:i" }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="4" class="text-muted">Belum ada submission.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<a href="{% url 'course_detail' assignment.course.pk %}" class="btn btn-secondary">← Kembali ke Course</a>
+{% endblock %}

@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # Redis Cache Server
+  redis:
+    image: redis:alpine
+    container_name: lms-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    restart: unless-stopped
+
+  # Django Web Application (optional - bisa jalan local)
+  # web:
+  #   build: .
+  #   container_name: lms-web
+  #   ports:
+  #     - "8000:8000"
+  #   volumes:
+  #     - .:/app
+  #   depends_on:
+  #     - redis
+  #   environment:
+  #     - DEBUG=True
+  #     - REDIS_URL=redis://redis:6379/1
+  #   command: python manage.py runserver 0.0.0.0:8000
+
+volumes:
+  redis_data:

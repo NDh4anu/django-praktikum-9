@@ -1,0 +1,169 @@
+[
+{
+  "model": "courses.course",
+  "pk": 1,
+  "fields": {
+    "title": "Pemrograman Web",
+    "description": "Belajar pengembangan web dengan Django Framework",
+    "instructor": 2,
+    "created_at": "2025-11-28T07:46:40.188Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 2,
+  "fields": {
+    "title": "Basis Data",
+    "description": "Belajar konsep database dan SQL",
+    "instructor": 2,
+    "created_at": "2025-11-28T07:46:40.328Z"
+  }
+},
+{
+  "model": "courses.course",
+  "pk": 3,
+  "fields": {
+    "title": "Pemrograman Sisi Server",
+    "description": "Backend development dengan Python dan Django ORM",
+    "instructor": 2,
+    "created_at": "2025-11-28T07:46:40.477Z"
+  }
+},
+{
+  "model": "courses.lesson",
+  "pk": 1,
+  "fields": {
+    "course": 1,
+    "title": "Intro Django",
+    "content": "Pengenalan framework Django dan arsitektur MVT"
+  }
+},
+{
+  "model": "courses.lesson",
+  "pk": 2,
+  "fields": {
+    "course": 1,
+    "title": "Model ORM",
+    "content": "Membuat model dan relasi database"
+  }
+},
+{
+  "model": "courses.lesson",
+  "pk": 3,
+  "fields": {
+    "course": 1,
+    "title": "Views & Templates",
+    "content": "Membuat views dan templates dengan Bootstrap"
+  }
+},
+{
+  "model": "courses.lesson",
+  "pk": 4,
+  "fields": {
+    "course": 2,
+    "title": "Pengenalan Database",
+    "content": "Konsep dasar database relasional"
+  }
+},
+{
+  "model": "courses.lesson",
+  "pk": 5,
+  "fields": {
+    "course": 2,
+    "title": "SQL Query",
+    "content": "SELECT, INSERT, UPDATE, DELETE"
+  }
+},
+{
+  "model": "courses.student",
+  "pk": 1,
+  "fields": {
+    "user": 3,
+    "courses": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "courses.assignment",
+  "pk": 1,
+  "fields": {
+    "course": 1,
+    "title": "Tugas 1 - Setup Django",
+    "deadline": "2025-12-05T07:46:41.263Z"
+  }
+},
+{
+  "model": "courses.assignment",
+  "pk": 2,
+  "fields": {
+    "course": 1,
+    "title": "Tugas 2 - Implementasi Model",
+    "deadline": "2025-12-12T07:46:41.388Z"
+  }
+},
+{
+  "model": "courses.assignment",
+  "pk": 3,
+  "fields": {
+    "course": 2,
+    "title": "Tugas DB - Normalisasi",
+    "deadline": "2025-12-08T07:46:41.521Z"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$065jaJIfXJ7QkbgIKgAr8x$iAlOz+mREBcNFqgPSWsNaLYhtmOvVenWW0x14c4Dxuc=",
+    "last_login": "2025-11-28T07:44:16.627Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-11-28T07:05:53.629Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "dosen1",
+    "first_name": "",
+    "last_name": "",
+    "email": "dosen1@lms.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-11-28T07:46:39.822Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "mahasiswa1",
+    "first_name": "",
+    "last_name": "",
+    "email": "mhs1@lms.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-11-28T07:46:41.644Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]

@@ -1,0 +1,9 @@
+View,Metrik,Sebelum Optimasi,Sesudah Optimasi,Peningkatan (%)
+Course List,Jumlah Query,10,1,90.0
+Course List,Waktu Eksekusi (ms),7.17,2.30,68.0
+Course Detail,Jumlah Query,6,4,33.3
+Course Detail,Waktu Eksekusi (ms),4.25,4.06,4.4
+Assignment Detail,Jumlah Query,4,2,50.0
+Assignment Detail,Waktu Eksekusi (ms),2.05,1.84,10.3
+Student Courses (M2M),Jumlah Query,5,2,60.0
+Student Courses (M2M),Waktu Eksekusi (ms),3.08,2.27,26.4

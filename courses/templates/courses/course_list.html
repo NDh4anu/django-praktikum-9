@@ -1,0 +1,25 @@
+{% extends 'courses/base.html' %}
+
+{% block content %}
+<h2 class="mb-3">Daftar Mata Kuliah</h2>
+<div class="row">
+    {% for course in courses %}
+    <div class="col-md-4">
+        <div class="card mb-3 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">{{ course.title }}</h5>
+                <p class="card-text text-muted">{{ course.description|truncatewords:20 }}</p>
+                <p>Oleh: <strong>{{ course.instructor.username|default:"Tidak ada" }}</strong></p>
+                <a class="btn btn-primary" href="{% url 'course_detail' course.pk %}">
+                    Detail
+                </a>
+            </div>
+        </div>
+    </div>
+    {% empty %}
+    <div class="col-12">
+        <p class="text-muted">Belum ada mata kuliah.</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
